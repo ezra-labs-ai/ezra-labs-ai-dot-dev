@@ -105,6 +105,25 @@ body {
   line-height: 1.6;
 }
 
+.llm-noscript {
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.25rem var(--gut) 0.25rem;
+  color: var(--ink);
+  background: var(--gray-100);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.llm-noscript p {
+  margin: 0 0 0.75rem;
+}
+
+.llm-noscript a {
+  color: var(--ink);
+}
+
 .skip-intro {
   position: absolute;
   left: 12px;

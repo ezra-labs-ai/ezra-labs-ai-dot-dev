@@ -33,4 +33,7 @@ function prettyPages() {
 export default defineConfig({
   appType: "mpa",
   plugins: [prettyPages()],
+  server: {
+    allowedHosts: [".trycloudflare.com"],
+  },
 });

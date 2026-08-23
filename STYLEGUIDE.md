@@ -47,4 +47,4 @@ The tangle pointer is a charcoal mote (`.hero__fuzz`), not a hand.
 
 Public line: **Different views, same understanding.**
 
-Do not put workshop names, extract menus, or model wiring on the human viewport. `/llms.txt` is the LLM door; home is one URL.
+Do not put workshop names, extract menus, or model wiring on the human viewport. `/llms.txt` is the LLM door; home is one URL. Point to that file with `<link rel="llms-txt">` in every HTML head. Home and `/join` also keep a `<noscript>` copy of the brief for no-JS fetches.

@@ -8,6 +8,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `rel="llms-txt"` on every HTML page, plus a `<noscript>` brief on home and `/join`, so a no-JS fetch still finds `/llms.txt` and the three home beats.
 - Public git for [ezra-labs-ai-dot-dev](https://github.com/ezra-labs-ai/ezra-labs-ai-dot-dev): home, `/join`, `/privacy`, `/terms`, `/llms.txt`.
 - [`README.md`](README.md), [`README_AI.md`](README_AI.md), [`STYLEGUIDE.md`](STYLEGUIDE.md), this changelog.
 - Letterbox home and join: charcoal header and footer at 62px; paper middle. Coral header mark [`assets/coral-logo.png`](assets/coral-logo.png).

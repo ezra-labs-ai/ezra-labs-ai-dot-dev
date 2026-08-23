@@ -11,6 +11,8 @@ This git is the **public Ezra Labs marketing site** for **QUILT**: static Vite p
 | **This file** (`README_AI.md`) | You cloned or indexed the **repository** |
 | [`llms.txt`](llms.txt) | You fetched the **served site** (`/llms.txt`) |
 
+Every HTML page also has `<link rel="llms-txt" href="/llms.txt" />`. Home and `/join` include a `<noscript>` with the same brief, for fetches that do not run JavaScript and do not follow the link.
+
 Humans start at [`README.md`](README.md) and [`index.html`](index.html). Tokens: [`STYLEGUIDE.md`](STYLEGUIDE.md). History: [`CHANGELOG.md`](CHANGELOG.md).
 
 ## What the page does

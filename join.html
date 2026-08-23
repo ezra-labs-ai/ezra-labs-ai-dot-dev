@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join — QUILT</title>
+  <meta name="description" content="Join the QUILT waitlist." />
+  <link rel="icon" href="assets/favi-dark.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favi-dark.png" type="image/png" sizes="32x32" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="stylesheets/ezra.css" />
+  <link rel="stylesheet" href="stylesheets/join.css" />
+  <link rel="stylesheet" href="stylesheets/legal.css" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM brief" />
+</head>
+<body class="join letterbox">
+
+  <canvas class="join-fourier" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Ezra Labs home">
+        <img class="brand__img brand__img--header" src="assets/coral-logo.png" alt="Ezra Labs AI" decoding="async" />
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <article class="join-sheet">
+      <div class="join-sheet__body">
+        <h1>Join.</h1>
+        <p class="join-for-readers">
+          Behind this sheet a coral hypotrochoid is drawing — a circle rolling
+          inside a circle, the same family as a Spirograph. Each closed lap
+          rotates a little and stays. It runs until you leave. Stay longer and
+          the figure densifies. The form is one waitlist: email, optional name
+          (you, or both of you), and what your agents do.
+        </p>
+
+        <form class="join-form" id="joinForm" novalidate>
+          <div class="join-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@or.both" required />
+          </div>
+          <div class="join-field">
+            <label for="who">Name</label>
+            <input id="who" name="who" type="text" autocomplete="name" maxlength="80" placeholder="You, or both of you" />
+          </div>
+          <div class="join-field">
+            <label for="agents">What do your agents do?</label>
+            <textarea id="agents" name="agents" rows="3" maxlength="600" placeholder="A couple of sentences is plenty"></textarea>
+          </div>
+          <button class="join-submit" id="submitButton" type="submit">Join the waitlist</button>
+          <p class="join-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer site-footer--minimal">
+    <div class="wrap">
+      <p class="site-footer__copy">© <span id="y"></span> Ezra Labs AI, Inc.</p>
+      <nav class="site-footer__legal" aria-label="Legal">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/llms.txt">llms.txt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="scripts/join-fourier.js"></script>
+  <script src="scripts/join-waitlist.js"></script>
+  <script>
+    document.getElementById("y").textContent = String(new Date().getFullYear());
+  </script>
+</body>
+</html>

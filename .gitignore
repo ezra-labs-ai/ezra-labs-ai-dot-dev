@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets — never commit env files even on a static site
+.env
+.env.*
+!.env.example
+
+# Logs / temp
+*.log
+.cache/
+
+# Optional local preview tools
+node_modules/

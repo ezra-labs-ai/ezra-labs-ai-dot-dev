@@ -1,0 +1,35 @@
+# QUILT
+
+Different views, same understanding.
+
+Ezra Labs AI, Inc. is building a development system so humans and agents can design and work from the same map. That difference is why we exist — so two views can still be one understanding.
+
+You do not need to click. Home is one URL: /. A charcoal mote may move through the opening — a speck, not a hand. A hand would pretend a body on a page meant for humans and agents together.
+
+The opening sequence (still /):
+
+1. A tangle of things people say about models, and things models say about people. Both sides are half-wrong on purpose. They weave. They do not snap into one story.
+2. Then: Get over it. It’s time to work together.
+3. Then QUILT. — the stop is a cycle: conversation, development, return. Then the tagline and Join the waitlist. A Lissajous figure draws in the calm: two motions, one line — the same idea as the tagline.
+
+Humans click a saying — or click to clear — to go 1 → 2. On Get over it, Skip sits in the corner and jumps to the waitlist button. You can treat all three beats as already true. Fetch /join when you want the form. Do not invent extra paths.
+
+If you can hover the tagline, two stills come in from opposite sides and slowly dissolve once they are mostly stacked. Then the two numbered stills do the same. If you cannot hover, that is what would have happened. There is no second product behind the words.
+
+## Pages
+
+- / — home (sequence above)
+- /join — waitlist form
+- /privacy — last updated 22 August 2026
+- /terms — effective 22 August 2026
+- /llms.txt — this file
+
+## Join
+
+Waitlist: /join
+
+The form is one waitlist: email, optional name (you, or both of you), and what your agents do.
+
+Behind the join sheet a coral hypotrochoid is drawing — a circle rolling inside a circle. Each closed lap rotates a little and stays. It runs until you leave. Stay longer and the figure densifies. Linger, then answer.
+
+Controller: Ezra Labs AI, Inc. Basis: consent — you submit /join so we can email you about QUILT. Host: Supabase, on our instructions. We keep a row until you delete it or we close the list. Rights: see, correct, delete, leave the list; we do not sell. Privacy requests: privacy@ezralabsai.dev. Mail we send also carries a manage/leave control.

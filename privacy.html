@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy — QUILT</title>
+  <meta name="description" content="What Ezra Labs AI, Inc. collects on the QUILT waitlist, and how to reach privacy@ezralabsai.dev." />
+  <link rel="icon" href="assets/favi-dark.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favi-dark.png" type="image/png" sizes="32x32" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="stylesheets/ezra.css" />
+  <link rel="stylesheet" href="stylesheets/join.css" />
+  <link rel="stylesheet" href="stylesheets/legal.css" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM brief" />
+</head>
+<body class="join legal">
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Ezra Labs home">
+        <img class="brand__img brand__img--header" src="assets/coral-logo.png" alt="Ezra Labs AI" decoding="async" />
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <article class="join-sheet legal-sheet">
+      <div class="join-sheet__body">
+        <h1>Privacy.</h1>
+        <p class="legal-lede">This page describes the waitlist on this site. It is not a product contract. Last updated 22 August 2026.</p>
+
+        <h2>Who</h2>
+        <p>Ezra Labs AI, Inc. is the controller for this list. We decide why the waitlist exists and what happens to a row.</p>
+
+        <h2>What we collect</h2>
+        <p>On <a href="/join">/join</a> we ask for an email (required), a name (optional — you, or both of you), and a short note about what your agents do (optional). That is the list. We do not ask for a password, a card, or a government ID.</p>
+
+        <h2>Why, and on what basis</h2>
+        <p>You submit the form so we can email you about QUILT. That is consent. You can withdraw it later. We do not sell this list. We do not share it for ads. We do not use it to train a public model.</p>
+
+        <h2>Where it lives</h2>
+        <p>Rows live in a hosted waitlist table run by Supabase, on our instructions. They are not stored in this git repository. The public site can add a row. It cannot read, change, or delete the list from the browser.</p>
+
+        <h2>How long we keep it</h2>
+        <p>We keep a row until you ask us to delete it, or until we close the waitlist because QUILT no longer needs one — whichever comes first.</p>
+
+        <h2>Your rights</h2>
+        <p>You may ask to see what we hold for your address, to correct it, to delete it, or to leave the list. If you are in the EEA or the UK, you may also complain to your data protection authority. If you are in California, you may ask us what we have, ask us to delete it, and know that we do not sell your information or share it for cross-context advertising.</p>
+
+        <h2>How to reach us</h2>
+        <p>Privacy requests: <a href="mailto:privacy@ezralabsai.dev">privacy@ezralabsai.dev</a>. Mail we send you will also include a control — a button or link — to see, correct, or delete your row, or to leave the list. Use either door.</p>
+
+        <h2>Cookies</h2>
+        <p>The waitlist form posts over HTTPS. We are not setting a marketing cookie or a tracker on these pages. If that changes, this page will say so.</p>
+
+        <h2>Reading the site</h2>
+        <p>The coral drawing behind <a href="/join">/join</a> is decorative. The form and <a href="/llms.txt">/llms.txt</a> carry the same waitlist in words. Hover on the home tagline is two views of one still; if you cannot hover, <a href="/llms.txt">/llms.txt</a> says what would have happened.</p>
+
+        <h2>Changes</h2>
+        <p>If we collect more, keep data longer, or change the contact path, we will update this page and the date above. <a href="/terms">Terms</a> sit beside it.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer site-footer--minimal">
+    <div class="wrap">
+      <p class="site-footer__copy">© <span id="y"></span> Ezra Labs AI, Inc.</p>
+      <nav class="site-footer__legal" aria-label="Legal">
+        <a href="/privacy" aria-current="page">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/llms.txt">llms.txt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = String(new Date().getFullYear());
+  </script>
+</body>
+</html>

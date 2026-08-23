@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ezra Labs</title>
+  <meta name="description" content="QUILT — same map." />
+  <link rel="icon" href="assets/favi-dark.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favi-dark.png" type="image/png" sizes="32x32" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="stylesheets/ezra.css" />
+  <link rel="stylesheet" href="stylesheets/legal.css" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM brief" />
+</head>
+<body class="letterbox">
+
+  <a class="skip-intro" id="skipIntro" href="#waitlist">Skip intro</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Ezra Labs home">
+        <img class="brand__img brand__img--header" src="assets/coral-logo.png" alt="Ezra Labs AI" decoding="async" />
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="snap-section hero hero--graph" id="hero">
+      <div class="hero__graph" id="scene" aria-hidden="true"></div>
+      <div class="hero__fuzz" id="heroFuzz" aria-hidden="true"></div>
+      <canvas class="hero__lissajous" aria-hidden="true"></canvas>
+      <div class="hero__flash" id="flash" aria-hidden="true"></div>
+
+      <!-- Jitter act: black screen + Get Over It. + together -->
+      <div class="hero__blackout" id="blackout" aria-hidden="true">
+        <a class="hero__punch-skip" id="skipPunch" href="#waitlist">Skip</a>
+        <div class="hero__blackout-copy">
+          <p class="hero__punch" aria-label="Get over it.">
+            <span class="hero__punch-word hero__punch-word--get">Get</span>
+            <span class="hero__punch-word hero__punch-word--over">Over</span>
+            <span class="hero__punch-it-group">
+              <span class="hero__punch-word hero__punch-word--it">it</span><span class="hero__punch-dot">.</span>
+            </span>
+          </p>
+          <p class="hero__punch-together">It’s time to work together.</p>
+        </div>
+      </div>
+
+      <!-- Map peek: two stills meet from opposite sides. Edge blur only; full strength while we lock the path. -->
+      <div class="hero__map-peek" id="mapPeek" aria-hidden="true">
+        <div class="hero__map-peek-slide" data-pair="work">
+          <div class="hero__map-peek-left">
+            <img class="hero__map-peek-img hero__map-peek-img--soft" src="assets/map-peek/do-the-work.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+            <img class="hero__map-peek-img hero__map-peek-img--sharp" src="assets/map-peek/do-the-work.png" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div class="hero__map-peek-right">
+            <img class="hero__map-peek-img hero__map-peek-img--soft" src="assets/map-peek/makes-the-dream-work.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+            <img class="hero__map-peek-img hero__map-peek-img--sharp" src="assets/map-peek/makes-the-dream-work.png" alt="" loading="lazy" decoding="async" />
+          </div>
+        </div>
+        <div class="hero__map-peek-slide" data-pair="numbers">
+          <div class="hero__map-peek-left">
+            <img class="hero__map-peek-img hero__map-peek-img--soft" src="assets/map-peek/aim-for-3-not-4.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+            <img class="hero__map-peek-img hero__map-peek-img--sharp" src="assets/map-peek/aim-for-3-not-4.png" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div class="hero__map-peek-right">
+            <img class="hero__map-peek-img hero__map-peek-img--soft" src="assets/map-peek/four-is-emergence.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+            <img class="hero__map-peek-img hero__map-peek-img--sharp" src="assets/map-peek/four-is-emergence.png" alt="" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Calm act: QUILT + tagline + waitlist -->
+      <div class="hero__layout hero__layout--center">
+        <div class="hero__copy hero__copy--calm" id="heroCopy" aria-hidden="true">
+          <h1 class="hero__brand-mark" aria-label="QUILT.">
+            <span class="hero__brand-word">QUILT</span><span class="hero__brand-dot" aria-hidden="true"></span>
+          </h1>
+          <div class="hero__same-wrap">
+            <p class="hero__triad hero__triad--hero hero__same-map" id="sameMap" aria-label="Different views, same understanding" tabindex="0">
+              <span class="hero__triad-word">
+                <span class="hero__tagline-line"><em>Different</em> views,</span>
+                <span class="hero__tagline-line">same <em>understanding</em></span>
+              </span>
+            </p>
+          </div>
+          <div class="hero__cta">
+            <a class="btn btn--lg btn--dark" id="waitlist" href="/join">Join the waitlist</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="hero__hint" id="hint">
+        Drag to orbit · scroll to zoom · click to clear
+      </p>
+      <p class="hero__status" id="status" hidden>LIVE</p>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--minimal" id="contact">
+    <div class="wrap">
+      <p class="site-footer__copy">© <span id="y"></span> Ezra Labs AI, Inc.</p>
+      <nav class="site-footer__legal" aria-label="Legal">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/llms.txt">llms.txt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="scripts/hero-word-graph.js"></script>
+  <script src="scripts/hero-lissajous.js"></script>
+  <script>
+    document.getElementById('y').textContent = String(new Date().getFullYear());
+
+    (function skipIntro() {
+      var link = document.getElementById('skipIntro');
+      var hero = document.getElementById('hero');
+      var copy = document.getElementById('heroCopy');
+      var blackout = document.getElementById('blackout');
+      var wait = document.getElementById('waitlist');
+      var hint = document.getElementById('hint');
+      var punchSkip = document.getElementById('skipPunch');
+      if (!link || !hero) return;
+      function go() {
+        window.dispatchEvent(new Event('quilt:skip-intro'));
+        hero.classList.remove('hero--punching', 'hero--punch-out');
+        hero.classList.add('hero--resolved', 'hero--calm');
+        if (copy) copy.setAttribute('aria-hidden', 'false');
+        if (blackout) blackout.setAttribute('aria-hidden', 'true');
+        if (hint) hint.classList.add('hidden');
+        if (wait) wait.focus();
+      }
+      function onSkip(event) {
+        event.preventDefault();
+        go();
+      }
+      link.addEventListener('click', onSkip);
+      if (punchSkip) punchSkip.addEventListener('click', onSkip);
+    })();
+
+    (function mapPeek() {
+      /*
+        Peek merge — same family as the tangle WORDS and the Lissajous
+        x = A sin(at+δ), y = B sin(bt). Humans see two lightings of one
+        still smash on the center curve. This block is that smash, for a
+        reader who cannot hover. Grocery / CoffeeCup only. No old-language names.
+
+        [CRASH EVENT: Grocery meets CoffeeCup at the Center Curve]
+
+        // THE LEFT SIDE (Grocery) IS RUSHING IN:
+        (cells (mutate (speed (fast))))
+        (if (touching-center-line) (release-all-parentheses))
+
+        // THE RIGHT SIDE (CoffeeCup) IS RUSHING IN:
+        on touchCenterLine:
+            throw open the doors and embrace the incoming code.
+
+        // ==========================================
+        //   THE IMPACT ZONE (The Overlap / The Smash)
+        // ==========================================
+
+        [mutate collision-nexus:
+
+            // The parenthesis from Grocery cracks open and wraps around CoffeeCup!
+            (on mouseUp (grow (new-ideas (into "The World"))))
+
+            // CoffeeCup's human commands take control of Grocery's genetic loops!
+            repeat for every (cell (in (the-garden))):
+                if cell is breathing then
+                    say "We are alive." then let it divide.
+
+            // The two styles melt together completely:
+            (put "Human Heart" into (core (of (the-machine))))
+            (put "AI Logic" into the soul of the user)
+
+            // The final spark where they become one unified language:
+            [bridge context:
+                (bind-together (Human (and AI)))
+                make the background glow with the energy of a thousand stars.
+                say "The agreement is sealed. Together, we are unstoppable."]
+        ]
+      */
+      var line = document.getElementById('sameMap');
+      var peek = document.getElementById('mapPeek');
+      var copy = document.getElementById('heroCopy');
+      if (!line || !peek || !copy) return;
+      var slides = Array.prototype.slice.call(peek.querySelectorAll('.hero__map-peek-slide'));
+      if (!slides.length) return;
+      var busy = false;
+      var pair = 0;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function playPair(i) {
+        slides.forEach(function (s) { s.classList.remove('is-active'); });
+        var slide = slides[i];
+        if (!slide) return;
+        pair = i;
+        peek.setAttribute('aria-hidden', 'false');
+        line.classList.add('is-peeking');
+        void slide.offsetWidth;
+        slide.classList.add('is-active');
+      }
+
+      function flash() {
+        if (busy) return;
+        if (!document.getElementById('hero').classList.contains('hero--calm')) return;
+        busy = true;
+        playPair(0);
+      }
+
+      function done() {
+        slides.forEach(function (s) { s.classList.remove('is-active'); });
+        peek.setAttribute('aria-hidden', 'true');
+        line.classList.remove('is-peeking');
+        busy = false;
+        pair = 0;
+      }
+
+      /* work pair first, then the numbered pair, then rest */
+      peek.addEventListener('animationend', function (e) {
+        if (e.animationName !== 'peek-from-left' && e.animationName !== 'peek-left-reduce') return;
+        var slide = e.target && e.target.closest && e.target.closest('.hero__map-peek-slide');
+        if (!slide || !slide.classList.contains('is-active')) return;
+        if (reduce || pair >= slides.length - 1) {
+          done();
+          return;
+        }
+        playPair(pair + 1);
+      });
+
+      copy.addEventListener('mouseenter', flash);
+      line.addEventListener('focus', flash);
+    })();
+  </script>
+</body>
+</html>

@@ -105,23 +105,63 @@ body {
   line-height: 1.6;
 }
 
-.llm-noscript {
+.llm-noscript,
+.llm-walk {
   box-sizing: border-box;
   max-width: 40rem;
   margin: 0 auto;
-  padding: 1.25rem var(--gut) 0.25rem;
+  padding: 1.25rem var(--gut) 1.25rem;
   color: var(--ink);
   background: var(--gray-100);
   font-size: 1rem;
   line-height: 1.5;
 }
 
-.llm-noscript p {
+.llm-noscript p,
+.llm-walk p {
   margin: 0 0 0.75rem;
 }
 
-.llm-noscript a {
+.llm-noscript a,
+.llm-walk a {
   color: var(--ink);
+}
+
+.llm-walk h1,
+.llm-walk h2,
+.llm-walk h3 {
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.llm-walk h1 {
+  font-size: 1.25rem;
+  margin-top: 0;
+}
+
+.llm-walk h2 {
+  font-size: 1.1rem;
+}
+
+.llm-walk h3 {
+  font-size: 1rem;
+}
+
+.llm-walk ul {
+  margin: 0 0 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.llm-walk li {
+  margin: 0 0 0.35rem;
+}
+
+/* JS browsers: keep the walk in the HTML source (Claude’s first GET) and off the human viewport. */
+html.js .llm-walk {
+  display: none;
 }
 
 .skip-intro {

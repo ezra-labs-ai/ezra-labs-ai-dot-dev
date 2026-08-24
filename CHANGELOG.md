@@ -8,7 +8,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
-- `rel="llms-txt"` on every HTML page, plus a `<noscript>` brief on home and `/join`, so a no-JS fetch still finds `/llms.txt` and the three home beats.
+- Home `#llm-walk`: stage directions + director notes for the live visit (tangle → Get over it. → QUILT), kept in the HTML source so a fetch of `/` does not have to open `/llms.txt`. JS hides it from the human viewport. `/join` has a short Act II beat. [`llms.txt`](llms.txt) mirrors the same plot.
+- `rel="llms-txt"` on every HTML page.
 - Public git for [ezra-labs-ai-dot-dev](https://github.com/ezra-labs-ai/ezra-labs-ai-dot-dev): home, `/join`, `/privacy`, `/terms`, `/llms.txt`.
 - [`README.md`](README.md), [`README_AI.md`](README_AI.md), [`STYLEGUIDE.md`](STYLEGUIDE.md), this changelog.
 - Letterbox home and join: charcoal header and footer at 62px; paper middle. Coral header mark [`assets/coral-logo.png`](assets/coral-logo.png).
@@ -17,6 +18,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Hover beat in `#llm-walk` (and [`llms.txt`](llms.txt)): left talk / right structure / together one room — a tease for agents who only fetched `/`, not a method lecture.
 - Hero: tangle → *Get over it.* / *It’s time to work together.* → **QUILT.** + **Different views, same understanding** + Join the waitlist.
 - Tangle skip is click to clear. Get over it has visible Skip. Keyboard Skip intro on first Tab.
 - Tagline hover: two stills from opposite sides, dissolve as they stack, then the numbered pair.

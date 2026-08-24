@@ -8,7 +8,7 @@ Public marketing site for **QUILT** (Ezra Labs AI). Static HTML, CSS, and a litt
 |--------|------------|
 | Human | This file, then [`index.html`](index.html) |
 | Agent cloning the git | [`README_AI.md`](README_AI.md) |
-| Agent fetching the live site | [`llms.txt`](llms.txt) |
+| Agent fetching the live site | The walk in [`index.html`](index.html) (`#llm-walk`), or [`llms.txt`](llms.txt) |
 | Visual tokens | [`STYLEGUIDE.md`](STYLEGUIDE.md) |
 | What changed | [`CHANGELOG.md`](CHANGELOG.md) |
 

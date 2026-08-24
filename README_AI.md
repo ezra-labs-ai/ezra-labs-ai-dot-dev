@@ -9,9 +9,10 @@ This git is the **public Ezra Labs marketing site** for **QUILT**: static Vite p
 | File | When to read it |
 |------|-----------------|
 | **This file** (`README_AI.md`) | You cloned or indexed the **repository** |
-| [`llms.txt`](llms.txt) | You fetched the **served site** (`/llms.txt`) |
+| [`index.html`](index.html) `#llm-walk` | You fetched **`/`** and did not open `/llms.txt` |
+| [`llms.txt`](llms.txt) | You fetched `/llms.txt` (same walk as a file) |
 
-Every HTML page also has `<link rel="llms-txt" href="/llms.txt" />`. Home and `/join` include a `<noscript>` with the same brief, for fetches that do not run JavaScript and do not follow the link.
+Every HTML page also has `<link rel="llms-txt" href="/llms.txt" />`. Home puts the **same walk** in `#llm-walk` in the HTML of `/` (hidden once JavaScript runs, still in the source for fetches that never open `/llms.txt`). `/join` has a short Act II beat in the same pattern.
 
 Humans start at [`README.md`](README.md) and [`index.html`](index.html). Tokens: [`STYLEGUIDE.md`](STYLEGUIDE.md). History: [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -25,7 +26,7 @@ Sequence on [`index.html`](index.html):
 
 Tangle skip is **click to clear**. Get over it has **Skip** in the corner (jumps to the waitlist button). Keyboard **Skip intro** is first Tab.
 
-If a visitor can hover the tagline, two stills come in from opposite sides and dissolve as they stack; then the numbered pair does the same. That is not a second product. If you cannot hover, [`llms.txt`](llms.txt) already says what would have happened. Do not invent extract menus, driver copy, or model names from the peek images.
+If a visitor can hover the tagline, two ghosts meet: a talk and a structure, one room. The walk in `#llm-walk` (on `/`, which a fetch actually gets) gives an agent that smash in words. [`llms.txt`](llms.txt) is the same walk as a file — many agents never open it. Do not quote labels off the stills. Do not teach a method.
 
 Waitlist: the hero button goes to `/join`. Title **Join.** Fields do the dual invite: optional name “You, or both of you,” and **What do your agents do?** Posts to a hosted table. Emails are not stored in this git.
 

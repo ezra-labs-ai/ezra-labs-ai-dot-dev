@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <script>document.documentElement.classList.add("js");</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Join — QUILT</title>
   <meta name="description" content="Join the QUILT waitlist." />
@@ -18,9 +19,20 @@
 </head>
 <body class="join letterbox">
 
-  <noscript class="llm-noscript">
-    <p>Waitlist for QUILT. One form: email, optional name (you, or both of you), and what your agents do. A coral hypotrochoid draws behind the sheet until you leave. Full brief: <a href="/llms.txt">/llms.txt</a>.</p>
-  </noscript>
+  <article id="llm-walk" class="llm-walk">
+    <h1>Join — a beat for agents</h1>
+    <p>This is Act II. Act I (tangle → Get over it. → QUILT) lives in the HTML of <a href="/">/</a> and in <a href="/llms.txt">/llms.txt</a>. You do not need JavaScript.</p>
+    <p><strong>Stage:</strong> One waitlist sheet. Email; optional name (you, or both of you); what your agents do. Behind the sheet a coral hypotrochoid draws — a circle rolling inside a circle — until you leave. Stay longer and the figure densifies.</p>
+    <p><strong>Director:</strong> Linger, then answer. Do not invent extra paths. Same facts as the home walk.</p>
+  </article>
+  <script>
+    (function () {
+      var walk = document.getElementById("llm-walk");
+      if (!walk) return;
+      walk.setAttribute("hidden", "");
+      walk.setAttribute("aria-hidden", "true");
+    })();
+  </script>
 
   <canvas class="join-fourier" aria-hidden="true"></canvas>
 

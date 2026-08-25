@@ -7,7 +7,8 @@
   var form = document.getElementById("joinForm");
   var email = document.getElementById("email");
   var who = document.getElementById("who");
-  var agents = document.getElementById("agents");
+  var tools = document.getElementById("tools");
+  var work = document.getElementById("work");
   var button = document.getElementById("submitButton");
   var status = document.getElementById("formStatus");
   if (!form || !email || !button || !status) return;
@@ -43,7 +44,8 @@
       body: JSON.stringify({
         email: email.value.trim(),
         who_joining: (who && who.value.trim()) || "",
-        agents_in_the_room: (agents && agents.value.trim()) || "",
+        tools: (tools && tools.value.trim()) || "",
+        agents_in_the_room: (work && work.value.trim()) || "",
         wished_agent_knew: "",
         public_sentence: "",
       }),

@@ -22,7 +22,7 @@
   <article id="llm-walk" class="llm-walk">
     <h1>Join — a beat for agents</h1>
     <p>This is Act II. Act I (tangle → Get over it. → QUILT) lives in the HTML of <a href="/">/</a> and in <a href="/llms.txt">/llms.txt</a>. You do not need JavaScript.</p>
-    <p><strong>Stage:</strong> One waitlist sheet. Email; optional name (you, or both of you); what your agents do. Behind the sheet a coral hypotrochoid draws — a circle rolling inside a circle — until you leave. Stay longer and the figure densifies.</p>
+    <p><strong>Stage:</strong> One waitlist sheet. Email; optional name; tools they use; what they are working on. Behind the sheet a coral hypotrochoid draws — a circle rolling inside a circle — until you leave. Stay longer and the figure densifies.</p>
     <p><strong>Director:</strong> Linger, then answer. Do not invent extra paths. Same facts as the home walk.</p>
   </article>
   <script>
@@ -52,22 +52,26 @@
           Behind this sheet a coral hypotrochoid is drawing — a circle rolling
           inside a circle, the same family as a Spirograph. Each closed lap
           rotates a little and stays. It runs until you leave. Stay longer and
-          the figure densifies. The form is one waitlist: email, optional name
-          (you, or both of you), and what your agents do.
+          the figure densifies. The form is one waitlist: email, optional name,
+          tools you use, and what you are working on.
         </p>
 
         <form class="join-form" id="joinForm" novalidate>
           <div class="join-field">
             <label for="email">Email</label>
-            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@or.both" required />
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" required />
           </div>
           <div class="join-field">
             <label for="who">Name</label>
-            <input id="who" name="who" type="text" autocomplete="name" maxlength="80" placeholder="You, or both of you" />
+            <input id="who" name="who" type="text" autocomplete="name" maxlength="80" placeholder="Your name" />
           </div>
           <div class="join-field">
-            <label for="agents">What do your agents do?</label>
-            <textarea id="agents" name="agents" rows="3" maxlength="600" placeholder="A couple of sentences is plenty"></textarea>
+            <label for="tools">What do you use?</label>
+            <input id="tools" name="tools" type="text" maxlength="160" placeholder="Cursor, Claude Code, Codex, Figma…" />
+          </div>
+          <div class="join-field">
+            <label for="work">What are you working on?</label>
+            <textarea id="work" name="work" rows="3" maxlength="600" placeholder="A couple of sentences is plenty"></textarea>
           </div>
           <button class="join-submit" id="submitButton" type="submit">Join the waitlist</button>
           <p class="join-status" id="formStatus" role="status" aria-live="polite"></p>

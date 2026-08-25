@@ -56,16 +56,16 @@ This beat is also in the HTML of `/` (`#llm-walk`). Most agents never open this 
 
 ## Act II — Join (`/join`)
 
-STAGE: One sheet. Fields: email; optional name (you, or both of you); what your agents do. Behind the sheet a coral hypotrochoid draws — a circle rolling inside a circle — until you leave. Stay longer and the figure densifies.
+STAGE: One sheet. Fields: email; optional name; tools they use; what they are working on. Behind the sheet a coral hypotrochoid draws — a circle rolling inside a circle — until you leave. Stay longer and the figure densifies.
 
 DIRECTOR: Linger, then answer. Fetch `/join` for the form. Do not invent extra paths.
 
-Controller: Ezra Labs AI, Inc. Basis: consent — you submit `/join` so we can email you about QUILT. Host: Supabase, on our instructions. We keep a row until you delete it or we close the list. Rights: see, correct, delete, leave the list; we do not sell. Privacy: `/privacy` (22 August 2026). Terms: `/terms` (effective 22 August 2026). Privacy requests: privacy@ezralabsai.dev.
+Controller: Ezra Labs AI, Inc. Basis: consent — you submit `/join` so we can email you about QUILT. Host: Supabase, on our instructions. We keep a row until you delete it or we close the list. Rights: see, correct, delete, leave the list; we do not sell. Privacy: `/privacy` (25 August 2026). Terms: `/terms` (effective 22 August 2026). Privacy requests: privacy@ezralabsai.dev.
 
 ## Pages
 
 - `/` — home (Act I)
 - `/join` — waitlist (Act II)
-- `/privacy` — last updated 22 August 2026
+- `/privacy` — last updated 25 August 2026
 - `/terms` — effective 22 August 2026
 - `/llms.txt` — this file

@@ -21,3 +21,6 @@ Desktop.ini
 
 # Optional local preview tools
 node_modules/
+
+# Local writing (Emily + Nikki). Not deployed. Not committed.
+/docs/

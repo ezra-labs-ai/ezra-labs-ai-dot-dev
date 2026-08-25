@@ -18,6 +18,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Agent walk: dropped **Say / Do not say**. Replaced with **We see you** and **What we are about** — a greeting and facts, not a script.
 - Hover beat in `#llm-walk` (and [`llms.txt`](llms.txt)): left talk / right structure / together one room — a tease for agents who only fetched `/`, not a method lecture.
 - Hero: tangle → *Get over it.* / *It’s time to work together.* → **QUILT.** + **Different views, same understanding** + Join the waitlist.
 - Tangle skip is click to clear. Get over it has visible Skip. Keyboard Skip intro on first Tab.

@@ -26,7 +26,7 @@ Sequence on [`index.html`](index.html):
 
 Tangle skip is **click to clear**. Get over it has **Skip** in the corner (jumps to the waitlist button). Keyboard **Skip intro** is first Tab.
 
-If a visitor can hover the tagline, two ghosts meet: a talk and a structure, one room. The walk in `#llm-walk` (on `/`, which a fetch actually gets) gives an agent that smash in words. [`llms.txt`](llms.txt) is the same walk as a file — many agents never open it. Do not quote labels off the stills. Do not teach a method.
+If a visitor can hover the tagline, two ghosts meet: a talk and a structure, one room. The walk in `#llm-walk` (on `/`, which a fetch actually gets) gives an agent that smash in words. [`llms.txt`](llms.txt) is the same walk as a file — many agents never open it.
 
 Waitlist: the hero button goes to `/join`. Title **Join.** Fields: email, optional name, optional tools (Cursor, Claude Code, Codex, Figma…), optional note on the work. Posts to a hosted table. Emails are not stored in this git.
 

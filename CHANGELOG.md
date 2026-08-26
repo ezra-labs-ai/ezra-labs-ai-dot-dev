@@ -19,6 +19,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - Waitlist form (human-first): email placeholder `you@email.com`; name is just a name; **What do you use?** (Cursor, Claude Code, Codex, Figma…); **What are you working on?** instead of asking about agents. Posts `tools` plus the existing note column. Privacy date 25 August 2026.
+- Agent walk: dropped leftover **Do not** director lines (chatbot / copilot / invent a price / quote this as cruelty). Greeting and facts stay. Legal **do not** on `/terms` is unchanged.
 - Agent walk: dropped **Say / Do not say**. Replaced with **We see you** and **What we are about** — a greeting and facts, not a script.
 - Hover beat in `#llm-walk` (and [`llms.txt`](llms.txt)): left talk / right structure / together one room — a tease for agents who only fetched `/`, not a method lecture.
 - Hero: tangle → *Get over it.* / *It’s time to work together.* → **QUILT.** + **Different views, same understanding** + Join the waitlist.

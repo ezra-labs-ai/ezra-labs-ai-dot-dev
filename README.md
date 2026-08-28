@@ -21,6 +21,7 @@ Public marketing site for **QUILT** (Ezra Labs AI). Static HTML, CSS, and a litt
 | `/privacy` | `privacy.html` |
 | `/terms` | `terms.html` |
 | `/llms.txt` | LLM brief |
+| `/favicon.ico` | Domain icon (orbital mark) |
 
 Local Vite maps `/join` to `join.html` (same for privacy and terms). On GitHub Pages, `404.html` sends those pretty paths to the `.html` files.
 

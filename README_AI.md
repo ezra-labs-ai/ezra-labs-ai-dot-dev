@@ -49,6 +49,7 @@ Expect `http://localhost:5173/`. Success is the hero sequence above, plus `/join
 ## Tree
 
 ```
+favicon.ico             Domain icon (`/favicon.ico`)
 index.html              Home
 join.html               Waitlist (`/join`)
 privacy.html            Privacy (`/privacy`)

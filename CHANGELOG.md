@@ -8,6 +8,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Root [`favicon.ico`](favicon.ico) (16 / 32 / 48, from the current orbital mark) so a fetch of `/llms.txt` or a bare domain icon is not a 404.
 - Home `#llm-walk`: stage directions + director notes for the live visit (tangle → Get over it. → QUILT), kept in the HTML source so a fetch of `/` does not have to open `/llms.txt`. JS hides it from the human viewport. `/join` has a short Act II beat. [`llms.txt`](llms.txt) mirrors the same plot.
 - `rel="llms-txt"` on every HTML page.
 - Public git for [ezra-labs-ai-dot-dev](https://github.com/ezra-labs-ai/ezra-labs-ai-dot-dev): home, `/join`, `/privacy`, `/terms`, `/llms.txt`.

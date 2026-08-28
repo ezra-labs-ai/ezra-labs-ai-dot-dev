@@ -32,7 +32,7 @@ Home (`body.letterbox`) and join (`body.join.letterbox`): charcoal top and botto
 
 ## Mark
 
-Header logo: [`assets/coral-logo.png`](assets/coral-logo.png) — orbital mark + **EZRA labs Ai** (coral on **Ai**). Favicon: `assets/favi-dark.svg` / `.png`.
+Header logo: [`assets/coral-logo.png`](assets/coral-logo.png) — orbital mark + **EZRA labs Ai** (coral on **Ai**). Favicon: [`/favicon.ico`](favicon.ico) at the domain root (what a link to `/llms.txt` looks up), plus `assets/favi-dark.svg` / `.png` on HTML pages.
 
 The tangle pointer is a charcoal mote (`.hero__fuzz`), not a hand.
 

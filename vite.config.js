@@ -2,8 +2,6 @@ import { defineConfig } from "vite";
 
 function prettyPages() {
   const map = {
-    "/join": "/join.html",
-    "/join/": "/join.html",
     "/privacy": "/privacy.html",
     "/privacy/": "/privacy.html",
     "/terms": "/terms.html",

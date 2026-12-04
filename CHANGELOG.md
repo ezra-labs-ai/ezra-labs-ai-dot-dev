@@ -6,6 +6,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Removed
+
+- The Join the waitlist button on the home calm act. `/join` (`join.html`) is off the site. `vite.config.js` and `404.html` no longer send `/join` to that file. The walk on `/` and in `llms.txt` no longer sends a reader there. Privacy and terms say the form is off, and that a row already submitted stays until the person asks to delete it.
+
 ### Added
 
 - Root [`favicon.ico`](favicon.ico) (16 / 32 / 48, from the current orbital mark) so a fetch of `/llms.txt` or a bare domain icon is not a 404.

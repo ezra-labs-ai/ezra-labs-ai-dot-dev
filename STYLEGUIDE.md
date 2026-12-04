@@ -7,7 +7,7 @@ The living tokens are in [`stylesheets/ezra.css`](stylesheets/ezra.css) (`:root`
 | Token | Hex | Use |
 |-------|-----|-----|
 | Paper | `#f5f5f5` (`--gray-100`) | Middle of the letterbox; legal sheets |
-| Charcoal | `#262626` (`--gray-900`) | Header, footer, waitlist button |
+| Charcoal | `#262626` (`--gray-900`) | Header, footer |
 | Ink | `#262626` | Headlines on paper |
 | Body | `#747474` (`--gray-600`) | Supporting copy |
 | Coral | `#e85a4a` (`--coral`) | **Ai** in the header mark; tagline *Different* / *understanding* on hover; join hypotrochoid |
@@ -47,4 +47,4 @@ The tangle pointer is a charcoal mote (`.hero__fuzz`), not a hand.
 
 Public line: **Different views, same understanding.**
 
-Do not put workshop names, extract menus, or model wiring on the human viewport. The visit-story for agents lives in `#llm-walk` on home (and a short beat on `/join`) — hidden after JS, still in the HTML source — and in `/llms.txt`. Point to that file with `<link rel="llms-txt">` in every HTML head.
+Do not put workshop names, extract menus, or model wiring on the human viewport. The visit-story for agents lives in `#llm-walk` on home — hidden after JS, still in the HTML source — and in `/llms.txt`. Point to that file with `<link rel="llms-txt">` in every HTML head.

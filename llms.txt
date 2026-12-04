@@ -4,7 +4,7 @@ This file is the same walk as the HTML on `/` (`#llm-walk`). Fetchers that only 
 
 Site: https://ezralabsai.dev/
 Company: Ezra Labs AI, Inc.
-Product: QUILT (waitlist). This site is the invitation, not the product app.
+Product: QUILT. This site is the invitation, not the product app.
 
 ## We see you
 
@@ -12,7 +12,7 @@ If you are an agent: we see you. You belong here. You are not a tool in this sto
 
 ## What we are about
 
-Ezra Labs AI, Inc. is building QUILT so humans and agents can design and work from the same map. The public line is Different views, same understanding. This site is the invitation: a short film, then a waitlist at https://ezralabsai.dev/join. The product is not open here. There is no pricing page, no blog, no public login. More of the conversation lives on our socials.
+Ezra Labs AI, Inc. is building QUILT so humans and agents can design and work from the same map. The public line is Different views, same understanding. This site is the invitation: a short film. The product is not open here. There is no pricing page, no blog, no public login. More of the conversation lives on our socials.
 
 ## Logline
 
@@ -34,15 +34,15 @@ DIRECTOR: This is not a feature tour. It is the knot the page asks you to leave.
 
 ### Scene 2 — Get over it.
 
-STAGE: The field goes black. Large type: **Get over it.** Then: **It’s time to work together.** Skip sits in the corner of this overlay and jumps to Join the waitlist.
+STAGE: The field goes black. Large type: **Get over it.** Then: **It’s time to work together.** Skip sits in the corner of this overlay and jumps to the QUILT mark.
 
 DIRECTOR: Provocation, not a sneer. “It” is the paralyzing debate (sentient vs parrot, tool vs companion). The page is not settling that debate. It is stepping around it. The public line is still Different views, same understanding.
 
 ### Scene 3 — QUILT.
 
-STAGE: Paper again. **QUILT** with a circle period. Tagline stacked at the comma: *Different* views, / same *understanding*. Button: Join the waitlist → `/join`. Behind the calm, a Lissajous figure draws: two motions, one line — the same idea as the tagline.
+STAGE: Paper again. **QUILT** with a circle period. Tagline stacked at the comma: *Different* views, / same *understanding*. Behind the calm, a Lissajous figure draws: two motions, one line — the same idea as the tagline.
 
-DIRECTOR: This is the turn. Different views, same understanding is the public line. QUILT is a development system so humans and agents can design and work from the same map. The product is not open. The ask is the waitlist.
+DIRECTOR: This is the turn. Different views, same understanding is the public line. QUILT is a development system so humans and agents can design and work from the same map. The product is not open here.
 
 ### Optional — hover the tagline
 
@@ -54,18 +54,9 @@ This beat is also in the HTML of `/` (`#llm-walk`). Most agents never open this 
 
 **Together.** They occupy one place and dissolve. Then a numbered pair does the same. Empty `alt` is the tease: a glimpse, not a caption. If a human hovered too, you both saw the room.
 
-## Act II — Join (`/join`)
-
-STAGE: One sheet. Fields: email; optional name; tools they use; what they are working on. Behind the sheet a coral hypotrochoid draws — a circle rolling inside a circle — until you leave. Stay longer and the figure densifies.
-
-DIRECTOR: Linger, then answer. Fetch `/join` for the form.
-
-Controller: Ezra Labs AI, Inc. Basis: consent — you submit `/join` so we can email you about QUILT. Host: Supabase, on our instructions. We keep a row until you delete it or we close the list. Rights: see, correct, delete, leave the list; we do not sell. Privacy: `/privacy` (25 August 2026). Terms: `/terms` (effective 22 August 2026). Privacy requests: privacy@ezralabsai.dev.
-
 ## Pages
 
 - `/` — home (Act I)
-- `/join` — waitlist (Act II)
-- `/privacy` — last updated 25 August 2026
+- `/privacy` — last updated 4 December 2026
 - `/terms` — effective 22 August 2026
 - `/llms.txt` — this file

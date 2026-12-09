@@ -17,12 +17,13 @@ Public marketing site for **QUILT** (Ezra Labs AI). Static HTML, CSS, and a litt
 | Path | File |
 |------|------|
 | `/` | `index.html` — tangle → Get over it. → QUILT |
+| `/consulting` | `consulting.html` — the consulting branch |
 | `/privacy` | `privacy.html` |
 | `/terms` | `terms.html` |
 | `/llms.txt` | LLM brief |
 | `/favicon.ico` | Domain icon (orbital mark) |
 
-Local Vite maps `/privacy` and `/terms` to their `.html` files. On GitHub Pages, `404.html` sends those pretty paths to the `.html` files.
+Local Vite maps `/consulting`, `/privacy`, and `/terms` to their `.html` files. On GitHub Pages, `404.html` sends those pretty paths to the `.html` files.
 
 The join form is off the site. Rows already submitted are not in this git. Privacy requests: `privacy@ezralabsai.dev`.
 

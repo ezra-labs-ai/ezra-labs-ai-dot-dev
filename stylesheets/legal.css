@@ -50,6 +50,19 @@
   margin-top: 0.85em;
 }
 
+.legal-sheet ol,
+.legal-sheet ul {
+  margin: 0.35em 0 0;
+  padding-left: 1.25em;
+  color: var(--ink);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.legal-sheet li + li {
+  margin-top: 0.65em;
+}
+
 .legal-caps {
   font-family: var(--font-mono);
   font-size: 0.78rem;

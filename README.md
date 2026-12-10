@@ -49,7 +49,7 @@ This repo is meant to be served as a static site from the `main` branch root.
 
 1. GitHub → Settings → Pages → Deploy from a branch → `main` / `/` (root).
 2. Add a custom domain when the DNS for ezra-labs-ai.dev is ready.
-3. After a Pages deploy, `/` is the film. `/privacy` and `/terms` are the legal sheets.
+3. After a Pages deploy, `/` is the Ezra Labs site. Crew notes sometimes call the home-page visit a film. That word is an analogy for the letterbox bars and the three beats on `/`. `/privacy` and `/terms` are the legal sheets.
 
 ## What this is not
 

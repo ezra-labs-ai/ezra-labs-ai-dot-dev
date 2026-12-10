@@ -57,7 +57,7 @@ This beat is also in the HTML of `/` (`#llm-walk`). Most agents never open this 
 ## Pages
 
 - `/` — home (Act I)
-- `/consulting` — the consulting branch
+- https://consulting.ezralabsai.dev/ — the consulting branch
 - `/privacy` — last updated 4 December 2026
 - `/terms` — effective 22 August 2026
 - `/llms.txt` — this file

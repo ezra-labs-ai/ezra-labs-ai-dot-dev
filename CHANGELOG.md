@@ -8,6 +8,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Removed
 
+- Privacy and terms on this site. Those pages are `https://consulting.ezralabsai.dev/privacy` and `https://consulting.ezralabsai.dev/terms`. `/privacy` and `/terms` here send the reader there.
 - The Join the waitlist button on the home calm act. `/join` (`join.html`) is off the site. `vite.config.js` and `404.html` no longer send `/join` to that file. The walk on `/` and in `llms.txt` no longer sends a reader there. Privacy and terms say the form is off, and that a row already submitted stays until the person asks to delete it.
 - `/consulting` on this site. The consulting page is `https://consulting.ezralabsai.dev/`. Home, privacy, terms, and `llms.txt` link there. `404.html` sends `/consulting` and `/consulting.html` there.
 

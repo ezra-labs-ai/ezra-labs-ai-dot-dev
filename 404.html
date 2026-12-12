@@ -11,12 +11,13 @@
         location.replace("https://consulting.ezralabsai.dev/" + location.search + location.hash);
         return;
       }
-      var map = {
-        "/privacy": "/privacy.html",
-        "/terms": "/terms.html"
-      };
-      if (map[path]) {
-        location.replace(map[path] + location.search + location.hash);
+      if (path === "/privacy" || path === "/privacy.html") {
+        location.replace("https://consulting.ezralabsai.dev/privacy" + location.search + location.hash);
+        return;
+      }
+      if (path === "/terms" || path === "/terms.html") {
+        location.replace("https://consulting.ezralabsai.dev/terms" + location.search + location.hash);
+        return;
       }
     })();
   </script>

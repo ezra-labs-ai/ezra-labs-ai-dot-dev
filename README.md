@@ -18,8 +18,8 @@ Public marketing site for **QUILT** (Ezra Labs AI). Static HTML, CSS, and a litt
 |------|------|
 | `/` | `index.html` — tangle → Get over it. → QUILT |
 | `https://consulting.ezralabsai.dev/` | the consulting branch, its own site |
-| `/privacy` | `privacy.html` |
-| `/terms` | `terms.html` |
+| `https://consulting.ezralabsai.dev/privacy` | privacy for the consulting site |
+| `https://consulting.ezralabsai.dev/terms` | terms for the consulting site |
 | `/llms.txt` | LLM brief |
 | `/favicon.ico` | Domain icon (orbital mark) |
 
@@ -49,7 +49,7 @@ This repo is meant to be served as a static site from the `main` branch root.
 
 1. GitHub → Settings → Pages → Deploy from a branch → `main` / `/` (root).
 2. Add a custom domain when the DNS for ezra-labs-ai.dev is ready.
-3. After a Pages deploy, `/` is the Ezra Labs site. Crew notes sometimes call the home-page visit a film. That word is an analogy for the letterbox bars and the three beats on `/`. `/privacy` and `/terms` are the legal sheets.
+3. After a Pages deploy, `/` is the Ezra Labs site. Crew notes sometimes call the home-page visit a film. That word is an analogy for the letterbox bars and the three beats on `/`. Privacy and terms are on `https://consulting.ezralabsai.dev/`.
 
 ## What this is not
 

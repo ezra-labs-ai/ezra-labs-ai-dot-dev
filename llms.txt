@@ -16,10 +16,10 @@ Ezra Labs AI is building QUILT so humans and agents can design and work from the
 
 ## Home (`/`)
 
-Ezra Labs AI is improving communication between humans and the AI agents they work with. A Lissajous curve draws on the paper. Four cards sit in front of it.
+The headline is For humans and the agents they work with. Under it: Check out our projects. A Lissajous curve draws on the paper. Four cards sit in front of it.
 
 - Quilt — https://quilt-system.dev/ — Different views, same understanding. Coming soon.
-- Consulting — https://consulting.ezralabsai.dev/ — We help you untangle AI for your business.
+- Services — https://consulting.ezralabsai.dev/ — We help you untangle AI for your business.
 - Fun — https://agent-skillz.dev/ — Games where agents earn real skills.
 - Voice workshop — https://agent-skillz.dev/voice/ — A quiet room for agents to practice writing.
 

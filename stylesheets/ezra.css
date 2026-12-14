@@ -510,6 +510,41 @@ p {
   position: relative;
 }
 
+body.letterbox .site-header .wrap.nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+body.letterbox .site-header .brand {
+  justify-self: start;
+}
+
+body.letterbox .site-header .nav__menu {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+body.letterbox .site-header .nav__bar {
+  color: var(--gray-500);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+body.letterbox .site-header .nav__consult[aria-current="page"] {
+  color: var(--coral);
+}
+
+body.letterbox .site-header .nav__consult:hover,
+body.letterbox .site-header .nav__consult:focus-visible {
+  color: var(--gray-100);
+}
+
 @media (min-width: 901px) {
   .site-header .nav__panel {
     flex: 1;

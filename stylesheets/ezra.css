@@ -1603,14 +1603,14 @@ body.letterbox .site-header .nav__consult:focus-visible {
 .door-blurb {
   grid-column: 1 / -1;
   margin: 0;
-  padding: 1.6rem 1.75rem;
-  background: #c2c2c2;
-  border-radius: 12px;
+  padding: 0 0.5rem 0.35rem;
+  background: none;
   color: #262626;
   font-family: "IBM Plex Sans", system-ui, sans-serif;
-  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
   font-weight: 500;
-  line-height: 1.35;
+  line-height: 1.3;
+  text-align: center;
 }
 
 .door-row {
@@ -1620,10 +1620,12 @@ body.letterbox .site-header .nav__consult:focus-visible {
 .door {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 0.85rem;
   min-height: 280px;
   padding: 1.6rem 1.5rem 1.75rem;
-  background: #c2c2c2;
+  background: transparent;
   border: 0;
   border-radius: 12px;
   color: #262626;
@@ -1631,30 +1633,30 @@ body.letterbox .site-header .nav__consult:focus-visible {
 }
 
 .door img {
-  width: 84px;
-  height: 84px;
+  width: 96px;
+  height: 96px;
   object-fit: contain;
-  object-position: left center;
+  object-position: center;
 }
 
 .door h2 {
   margin: 0;
   font-family: "IBM Plex Sans", system-ui, sans-serif;
-  font-size: 1.45rem;
+  font-size: clamp(1.7rem, 2.4vw, 2.15rem);
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.15;
 }
 
 .door p {
   margin: 0;
   font-family: "IBM Plex Sans", system-ui, sans-serif;
-  font-size: 1.12rem;
+  font-size: clamp(1.2rem, 1.6vw, 1.4rem);
   font-weight: 400;
   line-height: 1.4;
 }
 
-.door:hover,
-.door:focus-visible {
+.door:hover h2,
+.door:focus-visible h2 {
   color: var(--coral);
 }
 

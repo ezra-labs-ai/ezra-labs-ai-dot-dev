@@ -16,7 +16,7 @@ Ezra Labs AI is building QUILT so humans and agents can design and work from the
 
 ## Home (`/`)
 
-Ezra Labs AI is a Houston company. Humans and agents work from the same understanding. A Lissajous curve draws on the paper. Four cards sit in front of it.
+Ezra Labs AI is improving communication between humans and the AI agents they work with. A Lissajous curve draws on the paper. Four cards sit in front of it.
 
 - Quilt — https://quilt-system.dev/ — Different views, same understanding. Coming soon.
 - Consulting — https://consulting.ezralabsai.dev/ — We help you untangle AI for your business.

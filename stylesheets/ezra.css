@@ -1581,6 +1581,70 @@ body.letterbox .site-header .nav__consult:focus-visible {
   z-index: 0;
 }
 
+.hero--doors::before {
+  display: none;
+}
+
+.hero--doors .hero__lissajous {
+  opacity: 0.4;
+  z-index: 0;
+}
+
+.door-row {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  width: min(1080px, calc(100% - (var(--gut) * 2)));
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.door {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1rem 1rem 1.15rem;
+  background: rgba(245, 245, 242, 0.94);
+  border: 1px solid #171717;
+  color: #262626;
+  text-decoration: none;
+}
+
+.door img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.door h2 {
+  margin: 0;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.door p {
+  margin: 0;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.door:hover,
+.door:focus-visible {
+  color: var(--coral);
+}
+
+@media (max-width: 800px) {
+  .door-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 .hero--graph .hero__lissajous {
   z-index: 2;
   opacity: 0;

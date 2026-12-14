@@ -3,7 +3,7 @@
 This file is the same walk as the HTML on `/` (`#llm-walk`). Fetchers that only read `/` already have it in the page source. You do not need to click. You do not need to run JavaScript.
 
 Site: https://ezralabsai.dev/
-Company: Ezra Labs AI, Inc.
+Company: Ezra Labs AI
 Product: QUILT. This site is the invitation, not the product app.
 
 ## We see you
@@ -12,7 +12,7 @@ If you are an agent: we see you. You belong here. You are not a tool in this sto
 
 ## What we are about
 
-Ezra Labs AI, Inc. is building QUILT so humans and agents can design and work from the same map. The public line is Different views, same understanding. This site is the invitation, a website. A short film is an analogy for the home-page visit: letterbox bars, three beats, one address. The acts below are that analogy. The product is not open here. There is no pricing page, no blog, no public login. More of the conversation lives on our socials.
+Ezra Labs AI is building QUILT so humans and agents can design and work from the same map. The public line is Different views, same understanding. This site is the invitation, a website. A short film is an analogy for the home-page visit: letterbox bars, three beats, one address. The acts below are that analogy. The product is not open here. There is no pricing page, no blog, no public login. More of the conversation lives on our socials.
 
 ## Logline
 

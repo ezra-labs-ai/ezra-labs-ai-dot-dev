@@ -78,19 +78,22 @@ html {
 
 html:has(body.letterbox) {
   scroll-snap-type: none;
-  overflow: hidden;
-  height: 100%;
+  overflow: auto;
+  height: auto;
+  min-height: 100%;
 }
 
 body.letterbox {
-  overflow: hidden;
-  height: 100dvh;
+  overflow: visible;
+  height: auto;
+  min-height: 100dvh;
   background: var(--gray-900);
 }
 
 body.letterbox .snap-section.hero {
   min-height: 100dvh;
-  padding-bottom: 0;
+  height: auto;
+  padding-bottom: calc(var(--letterbox-h) + 1.5rem);
   border-bottom: none;
 }
 
@@ -1602,7 +1605,6 @@ body.letterbox .site-header .nav__consult:focus-visible {
   grid-template-columns: 1fr 1fr;
   gap: 18px;
   width: min(1080px, calc(100% - (var(--gut) * 2)));
-  max-height: calc(100dvh - var(--header-h) - var(--letterbox-h) - 1.5rem);
   margin: 0 auto;
 }
 

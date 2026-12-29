@@ -3255,3 +3255,77 @@ body.letterbox .snap-section.hero.hero--doors {
     font-size: 10.5px;
   }
 }
+
+/* ---- three-card home: one row of 3 equal cards on desktop/laptop ---- */
+@media (min-width: 801px) {
+  .door-bento {
+    grid-template-columns: repeat(3, 1fr);
+    width: min(1080px, calc(100% - (var(--gut) * 2)));
+  }
+}
+
+/* Three ~348px cards: keep each description on one line on laptop/desktop. */
+@media (min-width: 1100px) {
+  .door p {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile stack: keep all three cards the same height. */
+@media (max-width: 800px) {
+  .door {
+    min-height: 190px;
+    justify-content: center;
+  }
+}
+
+/* ---- bigger three cards on desktop/laptop to reduce vertical empty space ---- */
+@media (min-width: 801px) {
+  .door {
+    min-height: clamp(250px, 36vh, 320px);
+    justify-content: center;
+    gap: 0.9rem;
+    padding-top: 2rem;
+    padding-bottom: 2.1rem;
+  }
+
+  .door img {
+    width: 96px;
+    height: 96px;
+  }
+
+  .door h2 {
+    font-size: clamp(1.7rem, 2.4vw, 2.15rem);
+  }
+}
+
+/* ---- footer LinkedIn "in" icon ---- */
+body.letterbox .site-footer__legal {
+  display: flex;
+  align-items: center;
+}
+
+body.letterbox .site-footer__legal .site-footer__linkedin {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+body.letterbox .site-footer__linkedin svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: #ffffff;
+}
+
+body.letterbox .site-footer__linkedin:hover svg,
+body.letterbox .site-footer__linkedin:focus-visible svg {
+  fill: #ffffff;
+  opacity: 0.8;
+}
+
+body.letterbox .site-footer__linkedin:focus-visible {
+  outline: 2px solid var(--gray-100);
+  outline-offset: 3px;
+  border-radius: 3px;
+}

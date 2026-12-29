@@ -3329,3 +3329,50 @@ body.letterbox .site-footer__linkedin:focus-visible {
   outline-offset: 3px;
   border-radius: 3px;
 }
+
+/* Footer: LinkedIn, YouTube, and TikTok together */
+body.letterbox .site-footer__legal .site-footer__social {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+body.letterbox .site-footer__social a {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+body.letterbox .site-footer__social img {
+  display: block;
+}
+
+body.letterbox .site-footer__youtube img {
+  width: 21px;
+  height: auto;
+}
+
+body.letterbox .site-footer__tiktok img {
+  width: auto;
+  height: 17px;
+}
+
+body.letterbox .site-footer__social a:hover img,
+body.letterbox .site-footer__social a:focus-visible img {
+  opacity: 0.8;
+}
+
+body.letterbox .site-footer__social a:focus-visible {
+  outline: 2px solid var(--gray-100);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+@media (max-width: 520px) {
+  body.letterbox .site-footer__legal {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem 0.9rem;
+    flex-shrink: 1;
+  }
+}
